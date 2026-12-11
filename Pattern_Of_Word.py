@@ -5,7 +5,6 @@ pattern = input("Enter the pattern :")
 s = input("Enter the string :")
 
 words = s.split()
-
 seen = {}
 
 if len(pattern) != len(words):
